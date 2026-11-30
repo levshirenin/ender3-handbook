@@ -716,7 +716,7 @@ Input Shaping и Linear Advance — разные функции.
 
 ---
 
-# 13. Полезные ссылки K3D tech // Dmitry Sorkin
+# 13. Полезные ссылки
 
 - **K3D EBP — проект печатающей головы:** https://k3d.tech/projects/ebp/
 - **K3D tech — модернизация Ender-3:** https://www.youtube.com/watch?v=Ozurs525QfU
@@ -750,4 +750,3 @@ Input Shaping и Linear Advance — разные функции.
 - [Дефекты печати](https://ender3.club/Дефекты_печати)
 - [Виды оснований для печати](https://ender3.club/Виды_оснований_для_печати)
 - [Адгезивы](https://ender3.club/Адгезивы)
-- [Ender Mod Wiki](https://endermod.miraheze.org/wiki/Заглавная_страница_Ender_Mod) — недоступна во время проверки
